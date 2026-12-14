@@ -6,6 +6,7 @@
         <meta name="viewport"  content="width=device-width,
         initial-scale=1.0"> 
              <title>Calcolatrice</title>
+             <link rel="icon" href="favicon.ico" type="image/x-icon">
  
            <link rel="stylesheet" href="style.calcoli.css"> <!-- Il file CSS --> 
             <script  src="dataora.js"></script>
@@ -56,7 +57,7 @@
 
            const  display = document.getElementById('display'); 
 
-           aggiungi(valore);
+    //       aggiungi(valore);
             
           function calcola(){
 
@@ -111,7 +112,7 @@
                  conta=conta-1;
           do{	 
                 
-              	conta = conta+0.00000011;
+              	conta = conta+0.0000001;
               	radice =conta*conta;    	
             	}while ( radice<primo);
 
